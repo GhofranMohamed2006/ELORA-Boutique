@@ -1,4 +1,4 @@
-const WA="201000000000";
+const WA="01096578520";
 const link=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
 
 const items={

@@ -49,7 +49,7 @@ Then open `index.html` in your browser. No build step or dependencies are needed
 In the `<script>` section, change:
 
 ```js
-const WA = "201000000000"; // international format, no + or leading zeros
+const WA = "01096578520"; 
 ```
 
 **Products**
